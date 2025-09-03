@@ -1,0 +1,8 @@
+.bundle/
+log/
+tmp/
+*.log
+.env
+.env.local
+coverage/
+.byebug_history
